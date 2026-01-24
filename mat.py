@@ -373,5 +373,6 @@ entry3.place(relx=0.5, rely=0.5, anchor=CENTER)
 
 print("end of program")
 print("merge1")
+print("stash in merge branch")
 A
 win.mainloop()
