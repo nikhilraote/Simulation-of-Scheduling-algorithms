@@ -1,2 +1,1 @@
-Changes from master
-Changes from merge_branch
+Changes from master branch
