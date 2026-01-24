@@ -91,6 +91,7 @@ def mlq():
     plt.draw()
     plt.close()
     exit(1)
+    print("Changes done")
 
 def hrrn():
     print("hrrn")  
