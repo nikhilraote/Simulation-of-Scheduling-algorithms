@@ -373,4 +373,6 @@ entry3.place(relx=0.5, rely=0.5, anchor=CENTER)
 
 print("end of program")
 print("changes from main")
+
+print("from stash branch")
 win.mainloop()
